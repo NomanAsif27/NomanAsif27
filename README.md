@@ -167,7 +167,7 @@ I focus on solutions that improve:
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NomanAsif27&layout=compact" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NomanAsif27&layout=compact&langs_count=8" height="165" />
 </p>
 
 ---
