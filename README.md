@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Portfolio-pronauman.com-0A66C2?style=for-the-badge&logo=google-chrome" />
 </a>
   <a href="https://www.linkedin.com/in/noman-asif/"><img src="https://img.shields.io/badge/LinkedIn-Noman%20Asif-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:izaid57@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
+  <a href="mailto:nauman6077@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
 <a href="https://wa.me/966570107172">
   <img src="https://img.shields.io/badge/WhatsApp-Chat-success?style=for-the-badge&logo=whatsapp" />
 </a>
@@ -75,6 +75,11 @@ I focus on solutions that improve:
 - Multi-tenant SaaS platforms
 - Subscription and billing systems
 
+### ERP & Odoo
+- Odoo 19 Community: custom modules, approval workflows, accounting & payroll
+- Python 3, PostgreSQL, XML views, QWeb reports, OWL / JavaScript
+- Porting Enterprise modules to Community
+
 ### FinTech & Integrations
 - Mada
 - Visa / Mastercard
@@ -112,6 +117,14 @@ I focus on solutions that improve:
 ---
 
 ##  Featured Projects
+
+### 🧩 Odoo 19 Community Modules
+**20+ custom modules for accounting, expenses, payroll, budgets and HR approvals**
+- Multi-step expense and payroll approval workflows
+- GST tax invoice report with posting checks
+- Access-rights matrix widget (OWL)
+
+🔗 [View Repository](https://github.com/NomanAsif27/odoo-19-community-modules)
 
 ### 🏢 Tarh Platform
 **B2B Tender Management Ecosystem**
